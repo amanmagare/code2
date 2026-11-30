@@ -1,0 +1,8 @@
+print('hello world')
+print("hellow mike")
+print('hello world')
+print("hellow mike")
+print('hello world')
+print("hellow mike")
+print('hello world')
+print("hellow mike")
